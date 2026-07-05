@@ -1,0 +1,1 @@
+[{"book_id": 101, "shelf": "A", "rows": 1, "title": "Python", "author": "Eric Matthes", "copies": 5}, {"book_id": 102, "shelf": "B", "rows": 2, "title": "Java", "author": "Herbert Schildt", "copies": 3}]
